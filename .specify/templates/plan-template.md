@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**Gates determined based on PromptSmith Constitution:**
+
+- **Externally Simple & Usable**: Feature must provide simple, intuitive user experience
+- **Comprehensive Documentation**: All public APIs must have thorough documentation
+- **Modular Architecture**: Implementation must follow modular design principles
+- **Well-Commented Code**: All non-trivial code requires clear comments explaining the "why"
+- **Maintainability**: Code must be easy to maintain, extend, and debug
+- **Code Quality Standards**: Must pass all automated quality checks
+- **Development Workflow**: Must follow structured specification → planning → implementation → testing → documentation → review → integration workflow
 
 ## Project Structure
 
